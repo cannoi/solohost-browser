@@ -1,0 +1,23 @@
+'use strict';
+const assert = require('assert');
+const fs = require('fs');
+const path = require('path');
+const root = path.join(__dirname, '..');
+const app = fs.readFileSync(path.join(root, 'public/app.js'), 'utf8');
+const css = fs.readFileSync(path.join(root, 'public/style.css'), 'utf8');
+const live = fs.readFileSync(path.join(root, 'public/live-view.js'), 'utf8');
+const html = fs.readFileSync(path.join(root, 'public/index.html'), 'utf8');
+
+assert.ok(html.includes('id="btn-tab-count"'), 'tab count button exists');
+assert.ok(html.includes('id="tab-dropdown"'), 'tab dropdown exists');
+assert.ok(app.includes("e.target.closest('#btn-tab-count')"), 'delegated tab-count click handler exists');
+assert.ok(app.includes('function positionTabDropdown()'), 'dropdown has viewport-aware positioning');
+assert.ok(app.includes("document.body.appendChild(dd)"), 'dropdown is moved out of clipping form');
+assert.ok(app.includes("e.key === 'Escape'"), 'Escape closes dropdown');
+assert.ok(app.includes("dd.setAttribute('aria-hidden', 'false')"), 'open state is accessible');
+assert.ok(css.includes('.tab-dropdown[hidden] { display:none!important;'), 'hidden state is enforced');
+assert.ok(live.includes('setAbsoluteMousePosition(e)'), 'desktop mouse maps absolute pointer');
+assert.ok(live.includes("type: 'mouse', eventType: 'mousePressed'") && live.includes("type: 'mouse', eventType: 'mouseReleased'"), 'desktop pointer sends direct mouse press/release');
+assert.ok(live.includes("eventType: 'mousePressed'"), 'click sends mouse press');
+assert.ok(live.includes("eventType: 'mouseReleased'"), 'click sends mouse release');
+console.log('v11.3.3-regression: OK — Live desktop pointer/click and tab dropdown wiring');

@@ -1,0 +1,1618 @@
+{
+  "_doc": "Language data for the tier-1 intent classifier (v11.2.0). Add a language by adding one entry — no code change. Matching is word-boundary based for spaced scripts and substring based for CJK/Thai.",
+  "groups": {
+    "open": {
+      "en": [
+        "open",
+        "visit",
+        "go to",
+        "navigate to",
+        "launch"
+      ],
+      "vi": [
+        "mở",
+        "truy cập",
+        "đi tới",
+        "vào trang"
+      ],
+      "zh": [
+        "打开",
+        "開啟",
+        "打開",
+        "访问",
+        "訪問",
+        "前往",
+        "进入"
+      ],
+      "es": [
+        "abre",
+        "abrir",
+        "abra",
+        "ve a",
+        "visita",
+        "ir a"
+      ],
+      "fr": [
+        "ouvre",
+        "ouvrir",
+        "ouvrez",
+        "va sur",
+        "aller sur",
+        "visite"
+      ],
+      "pt": [
+        "abre",
+        "abrir",
+        "abra",
+        "vá para",
+        "ir para",
+        "visite",
+        "acesse",
+        "acessar"
+      ],
+      "hi": [
+        "खोलो",
+        "खोलें",
+        "खोलिए",
+        "खोलना",
+        "जाओ",
+        "जाएं"
+      ],
+      "ar": [
+        "افتح",
+        "فتح",
+        "زر",
+        "اذهب إلى",
+        "انتقل إلى"
+      ],
+      "ja": [
+        "開いて",
+        "開く",
+        "開け",
+        "アクセス",
+        "移動して"
+      ],
+      "ko": [
+        "열어",
+        "열기",
+        "접속",
+        "이동해",
+        "방문",
+        "열어줘",
+        "열어 줘",
+        "열어 주세요",
+        "열어주세요"
+      ],
+      "de": [
+        "öffne",
+        "öffnen",
+        "besuche",
+        "gehe zu",
+        "geh zu",
+        "rufe auf"
+      ],
+      "ru": [
+        "открой",
+        "открыть",
+        "перейди",
+        "зайди на",
+        "посети",
+        "откройте"
+      ],
+      "uk": [
+        "відкрий",
+        "відкрити",
+        "перейди",
+        "зайди на",
+        "відкрийте"
+      ],
+      "id": [
+        "buka",
+        "kunjungi",
+        "pergi ke",
+        "akses",
+        "membuka",
+        "buka kan",
+        "bukakan"
+      ],
+      "tr": [
+        "aç",
+        "açın",
+        "ziyaret et",
+        "git",
+        "açar mısın",
+        "açabilir misin",
+        "açmak"
+      ],
+      "th": [
+        "เปิด",
+        "ไปที่",
+        "เข้าเว็บ"
+      ],
+      "it": [
+        "apri",
+        "aprire",
+        "visita",
+        "vai su",
+        "vai a"
+      ],
+      "pl": [
+        "otwórz",
+        "otworzyć",
+        "odwiedź",
+        "wejdź na",
+        "przejdź do"
+      ],
+      "nl": [
+        "open",
+        "openen",
+        "bezoek",
+        "ga naar"
+      ],
+      "he": [
+        "פתח",
+        "פתחי",
+        "היכנס ל",
+        "גש ל"
+      ],
+      "fa": [
+        "باز کن",
+        "بازکن",
+        "برو به",
+        "مراجعه کن"
+      ],
+      "ur": [
+        "کھولو",
+        "کھولیں",
+        "جاؤ"
+      ],
+      "bn": [
+        "খোলো",
+        "খুলুন",
+        "যাও"
+      ],
+      "el": [
+        "άνοιξε",
+        "ανοίξτε",
+        "επισκέψου",
+        "πήγαινε σε"
+      ],
+      "fil": [
+        "buksan",
+        "buksan ang",
+        "pumunta sa",
+        "bisitahin",
+        "puntahan"
+      ]
+    },
+    "search": {
+      "en": [
+        "search",
+        "look up",
+        "find"
+      ],
+      "vi": [
+        "tìm",
+        "tìm kiếm",
+        "tra cứu"
+      ],
+      "zh": [
+        "搜索",
+        "搜尋",
+        "查找",
+        "查询",
+        "查一下",
+        "找"
+      ],
+      "es": [
+        "busca",
+        "buscar",
+        "busque",
+        "encuentra"
+      ],
+      "fr": [
+        "cherche",
+        "chercher",
+        "recherche",
+        "recherchez",
+        "trouve"
+      ],
+      "pt": [
+        "busca",
+        "buscar",
+        "pesquisa",
+        "pesquisar",
+        "procure",
+        "procurar"
+      ],
+      "hi": [
+        "खोजो",
+        "खोजें",
+        "ढूंढो",
+        "ढूंढें",
+        "सर्च"
+      ],
+      "ar": [
+        "ابحث",
+        "بحث",
+        "جد"
+      ],
+      "ja": [
+        "検索",
+        "探して",
+        "調べて",
+        "探す"
+      ],
+      "ko": [
+        "검색",
+        "찾아",
+        "찾기",
+        "검색해",
+        "찾아줘",
+        "찾아 줘",
+        "찾아 주세요"
+      ],
+      "de": [
+        "suche",
+        "suchen",
+        "finde",
+        "finden",
+        "recherchiere",
+        "such",
+        "suchst"
+      ],
+      "ru": [
+        "найди",
+        "искать",
+        "поищи",
+        "поиск",
+        "найдите",
+        "поищите"
+      ],
+      "uk": [
+        "знайди",
+        "шукай",
+        "пошукай",
+        "знайдіть",
+        "шукати"
+      ],
+      "id": [
+        "cari",
+        "carikan",
+        "temukan",
+        "telusuri",
+        "mencari",
+        "mencarikan",
+        "cari kan"
+      ],
+      "tr": [
+        "ara",
+        "arayın",
+        "bul",
+        "arama yap",
+        "arar mısın",
+        "aramak",
+        "arayabilir misin"
+      ],
+      "th": [
+        "ค้นหา",
+        "หา",
+        "ค้น"
+      ],
+      "it": [
+        "cerca",
+        "cercare",
+        "trova",
+        "trovare"
+      ],
+      "pl": [
+        "szukaj",
+        "wyszukaj",
+        "znajdź",
+        "szukać"
+      ],
+      "nl": [
+        "zoek",
+        "zoeken",
+        "vind",
+        "opzoeken"
+      ],
+      "he": [
+        "חפש",
+        "חפשי",
+        "מצא",
+        "חיפוש"
+      ],
+      "fa": [
+        "جستجو کن",
+        "جستجو",
+        "پیدا کن",
+        "بگرد"
+      ],
+      "ur": [
+        "تلاش کرو",
+        "تلاش کریں",
+        "ڈھونڈو",
+        "سرچ کرو"
+      ],
+      "bn": [
+        "খোঁজো",
+        "খুঁজুন",
+        "সার্চ করো",
+        "অনুসন্ধান"
+      ],
+      "el": [
+        "ψάξε",
+        "αναζήτησε",
+        "βρες",
+        "αναζήτηση"
+      ],
+      "fil": [
+        "hanapin",
+        "maghanap",
+        "maghanap ng",
+        "saliksikin",
+        "siyasatin"
+      ]
+    },
+    "compare": {
+      "en": [
+        "compare",
+        "versus",
+        "vs",
+        "comparison",
+        "cheapest",
+        "best price"
+      ],
+      "vi": [
+        "so sánh",
+        "so sanh",
+        "rẻ nhất"
+      ],
+      "zh": [
+        "比较",
+        "比較",
+        "对比",
+        "對比",
+        "最便宜"
+      ],
+      "es": [
+        "compara",
+        "comparar",
+        "comparación",
+        "versus",
+        "compare"
+      ],
+      "fr": [
+        "compare",
+        "comparer",
+        "comparez",
+        "comparaison"
+      ],
+      "pt": [
+        "compare",
+        "comparar",
+        "comparação"
+      ],
+      "hi": [
+        "तुलना"
+      ],
+      "ar": [
+        "قارن",
+        "مقارنة"
+      ],
+      "ja": [
+        "比較",
+        "比べて"
+      ],
+      "ko": [
+        "비교",
+        "비교해",
+        "비교하고"
+      ],
+      "de": [
+        "vergleiche",
+        "vergleichen",
+        "vergleich"
+      ],
+      "ru": [
+        "сравни",
+        "сравнить",
+        "сравнение",
+        "сравните",
+        "сравнивать"
+      ],
+      "uk": [
+        "порівняй",
+        "порівняти",
+        "порівняння",
+        "порівняйте",
+        "порівнювати"
+      ],
+      "id": [
+        "bandingkan",
+        "banding",
+        "perbandingan",
+        "membandingkan",
+        "mem bandingkan"
+      ],
+      "tr": [
+        "karşılaştır",
+        "karşılaştırın",
+        "kıyasla",
+        "karşılaştırmak",
+        "karşılaştırır mısın",
+        "kıyaslamak"
+      ],
+      "th": [
+        "เปรียบเทียบ",
+        "เทียบ"
+      ],
+      "it": [
+        "confronta",
+        "confrontare",
+        "confronto",
+        "paragona",
+        "paragonare"
+      ],
+      "pl": [
+        "porównaj",
+        "porównać",
+        "porównanie"
+      ],
+      "nl": [
+        "vergelijk",
+        "vergelijken",
+        "vergelijking"
+      ],
+      "he": [
+        "השווה",
+        "השוואה",
+        "השווי"
+      ],
+      "fa": [
+        "مقایسه"
+      ],
+      "ur": [
+        "موازنہ"
+      ],
+      "bn": [
+        "তুলনা"
+      ],
+      "el": [
+        "σύγκρινε",
+        "σύγκριση",
+        "συγκρίνετε"
+      ],
+      "fil": [
+        "ihambing",
+        "ikumpara",
+        "paghambingin",
+        "ikumpara ang presyo"
+      ]
+    },
+    "research": {
+      "en": [
+        "research",
+        "summarize",
+        "summarise",
+        "extract",
+        "collect",
+        "analyze",
+        "analyse",
+        "report on",
+        "deep dive",
+        "scrape",
+        "crawl",
+        "investigate",
+        "review",
+        "verify",
+        "look into",
+        "examine",
+        "explore",
+        "gather",
+        "compile",
+        "track",
+        "monitor",
+        "assess",
+        "evaluate",
+        "benchmark"
+      ],
+      "vi": [
+        "tóm tắt",
+        "tổng hợp",
+        "nghiên cứu",
+        "thu thập",
+        "phân tích",
+        "điều tra",
+        "kiểm tra",
+        "xem xét",
+        "rà soát",
+        "xác minh",
+        "khảo sát",
+        "theo dõi",
+        "đánh giá"
+      ],
+      "zh": [
+        "总结",
+        "總結",
+        "汇总",
+        "彙總",
+        "研究",
+        "分析",
+        "提取",
+        "收集",
+        "调查",
+        "調查",
+        "核查",
+        "检查",
+        "檢查",
+        "验证",
+        "驗證",
+        "审查",
+        "審查",
+        "跟踪",
+        "評估",
+        "评估"
+      ],
+      "es": [
+        "resume",
+        "resumir",
+        "investiga",
+        "investigar",
+        "analiza",
+        "recopila",
+        "extrae",
+        "revisar",
+        "comprobar",
+        "verificar",
+        "examinar",
+        "recopilar",
+        "seguir",
+        "evaluar"
+      ],
+      "fr": [
+        "résume",
+        "résumer",
+        "synthétise",
+        "analyse",
+        "analyser",
+        "extrais",
+        "collecte",
+        "enquêter",
+        "examiner",
+        "vérifier",
+        "contrôler",
+        "rechercher",
+        "collecter",
+        "suivre",
+        "évaluer"
+      ],
+      "pt": [
+        "resuma",
+        "resumir",
+        "analise",
+        "analisar",
+        "extraia",
+        "colete",
+        "investigar",
+        "verificar",
+        "examinar",
+        "coletar",
+        "acompanhar",
+        "avaliar"
+      ],
+      "hi": [
+        "सारांश",
+        "विश्लेषण",
+        "इकट्ठा",
+        "निकालो",
+        "शोध",
+        "जांच",
+        "जाँच",
+        "सत्यापित",
+        "समीक्षा",
+        "निगरानी",
+        "मूल्यांकन"
+      ],
+      "ar": [
+        "لخص",
+        "تلخيص",
+        "حلل",
+        "اجمع",
+        "استخرج",
+        "تحقق",
+        "راجع",
+        "افحص",
+        "راقب",
+        "قيّم",
+        "تحرّى"
+      ],
+      "ja": [
+        "要約",
+        "まとめて",
+        "分析",
+        "抽出",
+        "収集",
+        "調査",
+        "確認",
+        "検証",
+        "追跡",
+        "評価"
+      ],
+      "ko": [
+        "요약",
+        "정리",
+        "분석",
+        "추출",
+        "수집",
+        "조사",
+        "확인",
+        "검증",
+        "추적",
+        "평가"
+      ],
+      "de": [
+        "fasse zusammen",
+        "zusammenfassen",
+        "analysiere",
+        "extrahiere",
+        "sammle",
+        "untersuche",
+        "fass zusammen",
+        "untersuchen",
+        "prüfen",
+        "überprüfen",
+        "recherchieren",
+        "sammeln",
+        "verfolgen",
+        "bewerten"
+      ],
+      "ru": [
+        "обобщи",
+        "резюмируй",
+        "проанализируй",
+        "собери",
+        "извлеки",
+        "исследуй",
+        "обобщите",
+        "проанализируйте",
+        "соберите",
+        "проверь",
+        "изучи",
+        "отследи",
+        "оцени",
+        "проверить"
+      ],
+      "uk": [
+        "підсумуй",
+        "проаналізуй",
+        "збери",
+        "дослідж",
+        "підсумуйте",
+        "проаналізуйте",
+        "досліди",
+        "перевір",
+        "вивчи",
+        "відстеж",
+        "оціни"
+      ],
+      "id": [
+        "ringkas",
+        "rangkum",
+        "analisis",
+        "analisa",
+        "kumpulkan",
+        "ekstrak",
+        "teliti",
+        "merangkum",
+        "menganalisis",
+        "mengumpulkan",
+        "meringkas",
+        "selidiki",
+        "periksa",
+        "tinjau",
+        "verifikasi",
+        "pantau",
+        "evaluasi"
+      ],
+      "tr": [
+        "özetle",
+        "analiz et",
+        "topla",
+        "çıkar",
+        "araştır",
+        "özetlemek",
+        "analiz etmek",
+        "toplamak",
+        "incele",
+        "doğrula",
+        "kontrol et",
+        "izle",
+        "değerlendir"
+      ],
+      "th": [
+        "สรุป",
+        "วิเคราะห์",
+        "รวบรวม",
+        "ดึงข้อมูล",
+        "วิจัย",
+        "ตรวจสอบ",
+        "สืบค้น",
+        "ติดตาม",
+        "ประเมิน"
+      ],
+      "it": [
+        "riassumi",
+        "riassumere",
+        "analizza",
+        "estrai",
+        "raccogli",
+        "ricerca",
+        "indaga",
+        "verifica",
+        "controlla",
+        "esamina",
+        "monitora",
+        "valuta"
+      ],
+      "pl": [
+        "podsumuj",
+        "streść",
+        "przeanalizuj",
+        "zbierz",
+        "wyodrębnij",
+        "zbadaj",
+        "sprawdź",
+        "zweryfikuj",
+        "monitoruj",
+        "oceń"
+      ],
+      "nl": [
+        "vat samen",
+        "samenvatten",
+        "analyseer",
+        "verzamel",
+        "onderzoek",
+        "haal op",
+        "controleer",
+        "verifieer",
+        "bekijk",
+        "volg",
+        "beoordeel"
+      ],
+      "he": [
+        "סכם",
+        "סכמי",
+        "נתח",
+        "אסוף",
+        "חלץ",
+        "חקור",
+        "בדוק",
+        "אמת",
+        "עקוב",
+        "הערך"
+      ],
+      "fa": [
+        "خلاصه کن",
+        "تحلیل کن",
+        "استخراج کن",
+        "تحقیق کن",
+        "بررسی کن",
+        "تأیید کن",
+        "جمع‌آوری کن",
+        "پیگیری کن",
+        "ارزیابی کن"
+      ],
+      "ur": [
+        "خلاصہ کرو",
+        "تجزیہ کرو",
+        "جمع کرو",
+        "تحقیق کرو",
+        "جانچیں",
+        "تحقیق کریں",
+        "تصدیق کریں",
+        "جمع کریں",
+        "نگرانی کریں"
+      ],
+      "bn": [
+        "সারসংক্ষেপ",
+        "বিশ্লেষণ",
+        "সংগ্রহ করো",
+        "গবেষণা",
+        "যাচাই করুন",
+        "তদন্ত করুন",
+        "পর্যালোচনা করুন",
+        "সংগ্রহ করুন",
+        "মূল্যায়ন করুন"
+      ],
+      "el": [
+        "συνόψισε",
+        "ανάλυσε",
+        "συγκέντρωσε",
+        "έρευνα",
+        "ερεύνησε",
+        "έλεγξε",
+        "επαλήθευσε",
+        "παρακολούθησε",
+        "αξιολόγησε"
+      ],
+      "fil": [
+        "magsaliksik",
+        "saliksikin",
+        "suriin",
+        "pag-aralan"
+      ]
+    },
+    "list": {
+      "en": [
+        "list",
+        "top 3",
+        "top 5",
+        "top 10",
+        "top ten"
+      ],
+      "vi": [
+        "liệt kê",
+        "danh sách",
+        "top 3",
+        "top 5",
+        "top 10"
+      ],
+      "zh": [
+        "列出",
+        "列表",
+        "前三",
+        "前五",
+        "前十"
+      ],
+      "es": [
+        "lista",
+        "enumera",
+        "listar"
+      ],
+      "fr": [
+        "liste",
+        "énumère",
+        "lister"
+      ],
+      "pt": [
+        "liste",
+        "listar"
+      ],
+      "hi": [
+        "सूची",
+        "लिस्ट"
+      ],
+      "ar": [
+        "قائمة",
+        "اسرد"
+      ],
+      "ja": [
+        "リスト",
+        "一覧",
+        "上位"
+      ],
+      "ko": [
+        "목록",
+        "리스트",
+        "상위"
+      ],
+      "de": [
+        "liste",
+        "auflisten"
+      ],
+      "ru": [
+        "список",
+        "перечисли",
+        "топ"
+      ],
+      "uk": [
+        "список",
+        "перелічи",
+        "топ"
+      ],
+      "id": [
+        "daftar",
+        "sebutkan"
+      ],
+      "tr": [
+        "listele",
+        "liste"
+      ],
+      "th": [
+        "รายการ",
+        "ลิสต์",
+        "อันดับ"
+      ],
+      "it": [
+        "elenca",
+        "elencare",
+        "lista"
+      ],
+      "pl": [
+        "wypisz",
+        "lista",
+        "ranking"
+      ],
+      "nl": [
+        "lijst",
+        "noem"
+      ],
+      "he": [
+        "רשימה",
+        "פרט"
+      ],
+      "fa": [
+        "فهرست",
+        "لیست"
+      ],
+      "ur": [
+        "فہرست",
+        "لسٹ"
+      ],
+      "bn": [
+        "তালিকা",
+        "লিস্ট"
+      ],
+      "el": [
+        "λίστα",
+        "απαρίθμησε",
+        "κορυφαία"
+      ],
+      "fil": [
+        "ilista",
+        "maglista",
+        "ilagay ang listahan",
+        "ipakita ang listahan"
+      ]
+    }
+  },
+  "greetings": [
+    "hello",
+    "hi",
+    "hey",
+    "thanks",
+    "thank you",
+    "xin chào",
+    "chào",
+    "cảm ơn",
+    "你好",
+    "您好",
+    "谢谢",
+    "hola",
+    "gracias",
+    "bonjour",
+    "merci",
+    "olá",
+    "obrigado",
+    "obrigada",
+    "नमस्ते",
+    "धन्यवाद",
+    "مرحبا",
+    "شكرا",
+    "こんにちは",
+    "ありがとう",
+    "안녕하세요",
+    "감사합니다",
+    "hallo",
+    "danke",
+    "привет",
+    "спасибо",
+    "привіт",
+    "дякую",
+    "halo",
+    "terima kasih",
+    "merhaba",
+    "teşekkürler",
+    "สวัสดี",
+    "ขอบคุณ",
+    "ciao",
+    "grazie",
+    "cześć",
+    "dziękuję",
+    "hoi",
+    "bedankt",
+    "שלום",
+    "תודה",
+    "سلام",
+    "ممنون",
+    "السلام علیکم",
+    "شکریہ",
+    "হ্যালো",
+    "ধন্যবাদ",
+    "γεια",
+    "ευχαριστώ"
+  ],
+  "knownSites": [
+    "youtube",
+    "google",
+    "facebook",
+    "tiktok",
+    "maps",
+    "wikipedia",
+    "amazon",
+    "twitter",
+    "instagram",
+    "github",
+    "reddit",
+    "gmail",
+    "netflix"
+  ],
+  "priceWords": [
+    "price",
+    "prices",
+    "cost",
+    "cheap",
+    "cheapest",
+    "store",
+    "stores",
+    "shop",
+    "buy",
+    "giá",
+    "rẻ",
+    "mua",
+    "cửa hàng",
+    "价格",
+    "价",
+    "便宜",
+    "商店",
+    "买",
+    "precio",
+    "precios",
+    "barato",
+    "tienda",
+    "tiendas",
+    "comprar",
+    "prix",
+    "magasin",
+    "magasins",
+    "acheter",
+    "preço",
+    "preços",
+    "loja",
+    "lojas",
+    "कीमत",
+    "दाम",
+    "दुकान",
+    "सस्ता",
+    "سعر",
+    "أسعار",
+    "متجر",
+    "متاجر",
+    "価格",
+    "値段",
+    "店",
+    "가격",
+    "매장",
+    "Preis",
+    "Preise",
+    "günstig",
+    "цена",
+    "цены",
+    "магазин",
+    "магазинах",
+    "ціна",
+    "ціни",
+    "магазинах",
+    "harga",
+    "toko",
+    "fiyat",
+    "fiyatları",
+    "mağaza",
+    "ราคา",
+    "ร้าน",
+    "ร้านค้า",
+    "prezzo",
+    "prezzi",
+    "negozio",
+    "negozi",
+    "cena",
+    "ceny",
+    "sklep",
+    "sklepach",
+    "prijs",
+    "prijzen",
+    "winkel",
+    "winkels",
+    "מחיר",
+    "מחירים",
+    "חנות",
+    "חנויות",
+    "قیمت",
+    "فروشگاه",
+    "دکان",
+    "دکانوں",
+    "দাম",
+    "দোকান",
+    "τιμή",
+    "τιμές",
+    "κατάστημα",
+    "καταστήματα"
+  ],
+  "explainLead": [
+    "explain",
+    "tell me",
+    "what is",
+    "what's",
+    "why",
+    "how does",
+    "how do",
+    "define",
+    "giải thích",
+    "cho mình hỏi",
+    "là gì",
+    "tại sao",
+    "解释",
+    "解釋",
+    "什么是",
+    "为什么",
+    "explica",
+    "qué es",
+    "por qué",
+    "cuéntame",
+    "explique",
+    "quoi",
+    "pourquoi",
+    "explique-moi",
+    "o que é",
+    "por que",
+    "erkläre",
+    "was ist",
+    "warum",
+    "объясни",
+    "что такое",
+    "почему",
+    "説明して",
+    "とは",
+    "なぜ",
+    "설명해",
+    "무엇",
+    "왜",
+    "समझाओ",
+    "क्या है",
+    "क्यों",
+    "اشرح",
+    "ما هو",
+    "لماذا"
+  ],
+  "request": {
+    "en": [
+      "please",
+      "can you",
+      "could you",
+      "would you",
+      "will you",
+      "i want to",
+      "i'd like to",
+      "i would like",
+      "help me",
+      "i need you to",
+      "go ahead and"
+    ],
+    "vi": [
+      "làm ơn",
+      "vui lòng",
+      "hãy",
+      "giúp mình",
+      "giúp tôi",
+      "giúp em",
+      "bạn có thể",
+      "anh có thể",
+      "em có thể",
+      "cho mình",
+      "tôi muốn",
+      "mình muốn",
+      "nhờ bạn"
+    ],
+    "zh": [
+      "请",
+      "請",
+      "麻烦",
+      "麻煩",
+      "帮我",
+      "幫我",
+      "能不能",
+      "可以帮",
+      "你能",
+      "我想",
+      "我要"
+    ],
+    "es": [
+      "por favor",
+      "puedes",
+      "podrías",
+      "quiero",
+      "quisiera",
+      "ayúdame",
+      "necesito que"
+    ],
+    "fr": [
+      "s'il vous plaît",
+      "s'il te plaît",
+      "peux-tu",
+      "pouvez-vous",
+      "je voudrais",
+      "j'aimerais",
+      "aide-moi"
+    ],
+    "pt": [
+      "por favor",
+      "você pode",
+      "quero",
+      "gostaria",
+      "me ajude",
+      "pode"
+    ],
+    "hi": [
+      "कृपया",
+      "मुझे चाहिए",
+      "क्या आप",
+      "मेरे लिए",
+      "मदद करो"
+    ],
+    "ar": [
+      "من فضلك",
+      "لو سمحت",
+      "هل يمكنك",
+      "أريد",
+      "ساعدني"
+    ],
+    "ja": [
+      "お願い",
+      "ください",
+      "下さい",
+      "してほしい",
+      "したい",
+      "手伝って"
+    ],
+    "ko": [
+      "해줘",
+      "해주세요",
+      "부탁",
+      "하고 싶",
+      "도와줘"
+    ],
+    "de": [
+      "bitte",
+      "kannst du",
+      "könnten sie",
+      "ich möchte",
+      "ich will",
+      "hilf mir"
+    ],
+    "ru": [
+      "пожалуйста",
+      "можешь",
+      "можете",
+      "я хочу",
+      "помоги"
+    ],
+    "uk": [
+      "будь ласка",
+      "можеш",
+      "я хочу",
+      "допоможи"
+    ],
+    "id": [
+      "tolong",
+      "bisakah",
+      "bisa kamu",
+      "saya ingin",
+      "aku mau",
+      "bantu"
+    ],
+    "tr": [
+      "lütfen",
+      "yapar mısın",
+      "istiyorum",
+      "yardım et"
+    ],
+    "th": [
+      "ช่วย",
+      "กรุณา",
+      "ได้ไหม",
+      "อยาก"
+    ],
+    "it": [
+      "per favore",
+      "puoi",
+      "vorrei",
+      "aiutami"
+    ],
+    "pl": [
+      "proszę",
+      "możesz",
+      "chciałbym",
+      "pomóż"
+    ],
+    "nl": [
+      "alsjeblieft",
+      "kun je",
+      "ik wil",
+      "help me"
+    ],
+    "he": [
+      "בבקשה",
+      "תוכל",
+      "אני רוצה",
+      "עזור לי"
+    ],
+    "fa": [
+      "لطفا",
+      "لطفاً",
+      "میتونی",
+      "می‌خواهم",
+      "کمک کن"
+    ],
+    "ur": [
+      "برائے مہربانی",
+      "کیا آپ",
+      "میں چاہتا",
+      "مدد کریں"
+    ],
+    "bn": [
+      "দয়া করে",
+      "আপনি কি পারেন",
+      "আমি চাই",
+      "সাহায্য করো"
+    ],
+    "el": [
+      "παρακαλώ",
+      "μπορείς",
+      "θέλω",
+      "βοήθησέ με"
+    ]
+  },
+  "freshTopics": [
+    "weather",
+    "news",
+    "stock price",
+    "exchange rate",
+    "thời tiết",
+    "tin tức",
+    "giá vàng",
+    "tỷ giá",
+    "天气",
+    "天氣",
+    "新闻",
+    "新聞",
+    "汇率",
+    "clima",
+    "noticias",
+    "tiempo en",
+    "météo",
+    "actualités",
+    "actualites",
+    "previsão",
+    "notícias",
+    "मौसम",
+    "समाचार",
+    "الطقس",
+    "أخبار",
+    "天気",
+    "ニュース",
+    "날씨",
+    "뉴스",
+    "wetter",
+    "nachrichten",
+    "погода",
+    "новости",
+    "погоду",
+    "погода",
+    "новини",
+    "cuaca",
+    "berita",
+    "hava durumu",
+    "haberler",
+    "อากาศ",
+    "ข่าว",
+    "meteo",
+    "notizie",
+    "pogoda",
+    "wiadomości",
+    "weer",
+    "nieuws",
+    "מזג אוויר",
+    "חדשות",
+    "آب و هوا",
+    "اخبار",
+    "موسم",
+    "خبریں",
+    "আবহাওয়া",
+    "খবর",
+    "καιρός",
+    "νέα"
+  ],
+  "freshTime": [
+    "today",
+    "tonight",
+    "tomorrow",
+    "right now",
+    "latest",
+    "hôm nay",
+    "hiện nay",
+    "bây giờ",
+    "mới nhất",
+    "ngày mai",
+    "今天",
+    "现在",
+    "現在",
+    "最新",
+    "明天",
+    "hoy",
+    "ahora",
+    "mañana",
+    "aujourd'hui",
+    "maintenant",
+    "demain",
+    "hoje",
+    "agora",
+    "amanhã",
+    "आज",
+    "अभी",
+    "कल",
+    "اليوم",
+    "الآن",
+    "غدا",
+    "今日",
+    "明日",
+    "오늘",
+    "지금",
+    "내일",
+    "heute",
+    "jetzt",
+    "aktuell",
+    "morgen",
+    "сегодня",
+    "сейчас",
+    "завтра",
+    "сьогодні",
+    "зараз",
+    "hari ini",
+    "sekarang",
+    "besok",
+    "bugün",
+    "şimdi",
+    "yarın",
+    "วันนี้",
+    "ตอนนี้",
+    "พรุ่งนี้",
+    "oggi",
+    "adesso",
+    "domani",
+    "dziś",
+    "dzisiaj",
+    "teraz",
+    "jutro",
+    "vandaag",
+    "nu",
+    "היום",
+    "עכשיו",
+    "מחר",
+    "امروز",
+    "الان",
+    "فردا",
+    "আজ",
+    "এখন",
+    "σήμερα",
+    "τώρα",
+    "αύριο"
+  ],
+  "webCues": [
+    "online",
+    "website",
+    "websites",
+    "web",
+    "internet",
+    "sources",
+    "several sites",
+    "nguồn",
+    "trang web",
+    "website",
+    "mạng",
+    "网站",
+    "網站",
+    "网上",
+    "網上",
+    "来源",
+    "來源",
+    "sitios",
+    "fuentes",
+    "en línea",
+    "en linea",
+    "sites",
+    "sources",
+    "en ligne",
+    "sites web",
+    "sítios",
+    "fontes",
+    "वेबसाइट",
+    "ऑनलाइन",
+    "स्रोत",
+    "مواقع",
+    "موقع",
+    "مصادر",
+    "サイト",
+    "ネット",
+    "ウェブ",
+    "사이트",
+    "온라인",
+    "웹",
+    "quellen",
+    "онлайн",
+    "сайты",
+    "сайтов",
+    "источников",
+    "сайти",
+    "джерел",
+    "situs",
+    "sumber",
+    "çevrimiçi",
+    "siteler",
+    "kaynak",
+    "เว็บไซต์",
+    "แหล่ง",
+    "ออนไลน์",
+    "siti",
+    "fonti",
+    "strony",
+    "źródeł",
+    "bronnen",
+    "אתרים",
+    "מקורות",
+    "אונליין",
+    "وب‌سایت",
+    "منابع",
+    "ویب سائٹ",
+    "آن لائن",
+    "ওয়েবসাইট",
+    "অনলাইন",
+    "ιστοσελίδες",
+    "πηγές"
+  ],
+  "storeWords": [
+    "store",
+    "stores",
+    "shop",
+    "cửa hàng",
+    "商店",
+    "店",
+    "tienda",
+    "tiendas",
+    "magasin",
+    "magasins",
+    "loja",
+    "lojas",
+    "दुकान",
+    "متجر",
+    "متاجر",
+    "매장",
+    "магазин",
+    "магазинах",
+    "toko",
+    "mağaza",
+    "ร้าน",
+    "ร้านค้า",
+    "negozio",
+    "negozi",
+    "sklep",
+    "sklepach",
+    "winkel",
+    "winkels",
+    "חנות",
+    "חנויות",
+    "فروشگاه",
+    "دکان",
+    "دکانوں",
+    "দোকান",
+    "κατάστημα",
+    "καταστήματα",
+    "buy",
+    "mua",
+    "买",
+    "comprar",
+    "acheter",
+    "ceny"
+  ]
+}

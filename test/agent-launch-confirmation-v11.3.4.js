@@ -1,0 +1,18 @@
+'use strict';
+const assert = require('assert');
+const fs = require('fs');
+const ai = fs.readFileSync(require.resolve('../public/ai-panel.js'), 'utf8');
+const intent = fs.readFileSync(require.resolve('../lib/intent/classify.js'), 'utf8');
+const agentPrompt = fs.readFileSync(require.resolve('../lib/browser-agent.js'), 'utf8');
+const verbs = JSON.parse(fs.readFileSync(require.resolve('../lib/intent/verbs.json'), 'utf8'));
+assert.ok(ai.includes('async function requestAgentLaunch(text)'), 'Agent launch confirmation exists');
+assert.ok(ai.includes("if (await requestAgentLaunch(text)) await runAgentTask(text)"), 'new Agent task is gated by confirmation');
+assert.ok(ai.includes("language: _ci && _ci.language"), 'classified language is retained');
+assert.ok(ai.includes('lang: taskLang'), 'Agent receives detected user language');
+assert.ok(ai.includes('Browser Agent für diese Aufgabe starten?'), 'confirmation copy covers more detected languages');
+assert.ok(intent.includes('question marks, and indirect phrasing do not change intent'), 'LLM intent policy handles indirect requests');
+assert.ok(intent.includes('Do not promote every question into a browser task'), 'ordinary questions remain chat');
+assert.ok(verbs.groups.research.en.includes('investigate') && verbs.groups.research.vi.includes('xác minh'), 'multilingual action vocabulary expanded');
+assert.ok(agentPrompt.includes('never equate completing a tool call with completing the user task'), 'Agent must evaluate the actual outcome');
+assert.ok(agentPrompt.includes('up to 2 quality-repair passes'), 'Agent prompt documents bounded quality repair');
+console.log('agent-launch-confirmation-v11.3.4: OK');

@@ -1,0 +1,38 @@
+{
+  "at": "2026-11-28T09:27:09.149Z",
+  "machine": {
+    "freeMb": 3715,
+    "cpus": 1,
+    "load1": 0,
+    "recommended": 4
+  },
+  "scheduler": {
+    "jobs": 12,
+    "concurrency": 3,
+    "legacy_wave_ms": 1854,
+    "event_driven_ms": 863,
+    "improvement_pct": 53
+  },
+  "browser": {
+    "url": "https://example.com",
+    "runs": 5,
+    "tab_open_ms": [
+      134,
+      47,
+      46,
+      50,
+      49
+    ],
+    "goto_dcl_ms": [
+      19,
+      11,
+      18,
+      14,
+      12
+    ],
+    "parallel4_ms": 234,
+    "serial4_ms": 284,
+    "tab_open_p50": 49,
+    "goto_p50": 14
+  }
+}

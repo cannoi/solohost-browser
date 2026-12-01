@@ -1,0 +1,13 @@
+'use strict';
+const assert = require('assert');
+const fs = require('fs');
+const live = fs.readFileSync(require.resolve('../public/live-view.js'), 'utf8');
+const stream = fs.readFileSync(require.resolve('../lib/engine/live-stream.js'), 'utf8');
+assert.ok(live.includes("self._clickAtCursor('left', 1)"), 'touch tap maps to click');
+assert.ok(live.includes("type: 'mouse', eventType: 'mousePressed'") && live.includes("type: 'mouse', eventType: 'mouseReleased'"), 'desktop mouse uses direct down/up events');
+assert.ok(!/setTimeout\s*\(\s*function\s*\(\)\s*\{\s*self\._openDeviceKeyboard\(\)/.test(live), 'click must not auto-open keyboard');
+assert.ok(live.includes("msg.type === 'focus'"), 'remote editable-focus events control the device keyboard');
+assert.ok(live.includes('self._closeDeviceKeyboard()'), 'non-editable targets close the device keyboard');
+assert.ok(stream.includes('entry.inputQueue = (entry.inputQueue || Promise.resolve())'), 'CDP input events are serialized');
+assert.ok(stream.includes('then(() => handleInput(entry, msg))'), 'mouse move/press/release preserve event order');
+console.log('live-input-regression-v11.3.4: OK');

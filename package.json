@@ -1,0 +1,32 @@
+{
+  "name": "solohost-browser-hub",
+  "version": "11.3.6",
+  "description": "SoloHost Browser — stable Live touch scrolling, precise click and multilingual Agent output",
+  "main": "server.js",
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "start": "node server.js",
+    "test": "node test/security.js && node test/agent-web.js && node test/challenge.js && node test/agent-actions.js && node test/agent-report.js && node test/config.js && node test-v10.44.5-geo-storage.js && node test/agent-unify.js && node test/vietnamese-input.js && node test/proxy-manager.js && node test/personal-browser-signals.js && node test/keep-engine.js && node test/chrome-toolbar.js && node test/agent-general-loop.js && node test/agent-dynamic-playbook.js && node test/agent-bugfix-playbooks-secret.js && node test/agent-task-not-found-fix.js && node test/feedback-security.js && node test/responsive-profile.js && node test/browser-thumbnail.js && node test/bridge-base-csp.js && node test/ai-message-format.js && node test/ai-kernel-knowledge.js && node test/feedback-hub-paths.js && node test/agent-clarification-answer.js && node test/feedback-notices.js && node test/agent-search-loop-fix.js && node test/agent-candidate-quality.js && node test/agent-query-adjust.js && node test/agent-search-smart.js && node test/agent-query-repair.js && node test/agent-report-files.js && node test/agent-tools-standard.js && node test/observer-smart.js && node test/agent-action-recovery.js && node test/agent-vision-fallback.js && node test/agent-research-coverage.js && node test/agent-resource.js && node test/agent-plan-recovery.js && node test/agent-nav-resilience.js && node test/scheduler-event-driven.js && node test/live-tools-math.js && node test/i18n-parity.js && node test/intent-golden.js && node test/e2e-live-tools.js && node test/e2e-ai-dock.js && node test/e2e-one-frame.js && node test/intent-llm.js && node test/intent-natural.js && node test/intent-route.js && node test/v11.3.3-regression.js && node test/agent-quality-gate.js && node test/live-input-regression-v11.3.4.js && node test/live-input-queue-v11.3.4.js && node test/live-focus-keyboard-v11.3.4.js && node test/agent-launch-confirmation-v11.3.4.js && node test/intent-task-orientation-v11.3.4.js && node test/v11.3.5-regression.js && node test/agent-report-multilingual.js && node test/v11.3.6-runtime-regression.js",
+    "test:e2e": "node test-agent-e2e.js",
+    "test:agent": "node test-agent-v1026.js",
+    "test:all": "node test-core.js && node test-security.js && node test-bridge.js && node test-youtube.js && node test-backend-agent.js && node test-agent-v1026.js && node test-agent-evidence-v1029.js",
+    "test:core": "node test-core.js",
+    "test:legacy": "node test.js",
+    "test:phase1": "node test/phase1-live-input.js",
+    "test:phase2": "node test/media-policy.js",
+    "test:phase3": "node test/agent-tools-standard.js && node test/agent-tools-phase3.js",
+    "test:phase4": "node test/agent-intent-phase4.js",
+    "test:phase5": "node test/workflows-phase5.js",
+    "test:phase6": "node test/scheduler-phase6.js",
+    "verify": "node scripts/verify.js",
+    "bench": "node scripts/perf-bench.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "express": "^4.21.2",
+    "playwright": "1.51.1"
+  }
+}
